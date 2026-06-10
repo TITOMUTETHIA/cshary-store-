@@ -1,0 +1,161 @@
+{
+  "$id": "1",
+  "$values": [
+    {
+      "$id": "2",
+      "TransactionId": "382fc2e7-d47b-40d5-bcd6-f03185b1a1c0",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2024-05-31",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 15000,
+      "TransactionAmount": 800,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "Transfer from checking to savings account-(TRANSFER)"
+    },
+    {
+      "$id": "3",
+      "TransactionId": "8df7b7ff-55e5-4c40-bb07-49459bfeddc1",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2024-06-30",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 15800,
+      "TransactionAmount": 700,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "Transfer from checking to savings account-(TRANSFER)"
+    },
+    {
+      "$id": "4",
+      "TransactionId": "c2e7b022-76cd-4192-ab9c-ede83177eb6f",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2024-07-15",
+      "TransactionTime": "08:00:00",
+      "PriorBalance": 16500,
+      "TransactionAmount": 1400,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "free overdraft protection-(TRANSFER)-(TRANSFER)"
+    },
+    {
+      "$id": "5",
+      "TransactionId": "a0bef02e-f376-4234-bf36-d2e71986e9e0",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2024-08-31",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 15100,
+      "TransactionAmount": 800,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "Transfer from checking to savings account-(TRANSFER)"
+    },
+    {
+      "$id": "6",
+      "TransactionId": "695a838e-b6a5-4134-b9fd-daf92b1c0dd2",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2024-09-30",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 15900,
+      "TransactionAmount": 700,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "Transfer from checking to savings account-(TRANSFER)"
+    },
+    {
+      "$id": "7",
+      "TransactionId": "192d0e91-fd4a-4234-89c7-437df576ed8f",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2024-12-16",
+      "TransactionTime": "08:00:00",
+      "PriorBalance": 16600,
+      "TransactionAmount": 1400,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "free overdraft protection-(TRANSFER)-(TRANSFER)"
+    },
+    {
+      "$id": "8",
+      "TransactionId": "ef030547-4a18-46fc-a368-71eff33cb446",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2025-01-31",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 15200,
+      "TransactionAmount": 900,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "Transfer from checking to savings account-(TRANSFER)"
+    },
+    {
+      "$id": "9",
+      "TransactionId": "36ff55fc-8188-437f-bc2f-790ffd09cbec",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2025-05-31",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 16100,
+      "TransactionAmount": 900,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "Transfer from checking to savings account-(TRANSFER)"
+    },
+    {
+      "$id": "10",
+      "TransactionId": "7c51a7de-843d-4ee2-8ecc-1380c9d2c680",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2025-09-01",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 17000,
+      "TransactionAmount": 3935.5,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "free overdraft protection-(TRANSFER)-(TRANSFER)"
+    },
+    {
+      "$id": "11",
+      "TransactionId": "20e281a5-2515-4c40-a743-887a415d7f89",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2025-10-31",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 13064.5,
+      "TransactionAmount": 800,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "Transfer from checking to savings account-(TRANSFER)"
+    },
+    {
+      "$id": "12",
+      "TransactionId": "31de973b-4094-4fd5-98ff-0af79ea5d970",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2025-11-30",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 13864.5,
+      "TransactionAmount": 900,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "Transfer from checking to savings account-(TRANSFER)"
+    },
+    {
+      "$id": "13",
+      "TransactionId": "46ffad22-a67c-4179-817d-986d99b4ceee",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2026-01-31",
+      "TransactionTime": "12:00:00",
+      "PriorBalance": 14764.5,
+      "TransactionAmount": 900,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "Transfer from checking to savings account-(TRANSFER)"
+    },
+    {
+      "$id": "14",
+      "TransactionId": "42c8cf6e-9d41-4c48-96cc-886fe15fc6d8",
+      "TransactionType": "Transfer",
+      "TransactionDate": "2026-04-13",
+      "TransactionTime": "08:00:00",
+      "PriorBalance": 15664.5,
+      "TransactionAmount": 1400,
+      "SourceAccountNumber": 19887378,
+      "TargetAccountNumber": 19887378,
+      "Description": "free overdraft protection-(TRANSFER)-(TRANSFER)"
+    }
+  ]
+}

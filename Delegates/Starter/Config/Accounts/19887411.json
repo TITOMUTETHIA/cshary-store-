@@ -1,0 +1,8 @@
+{
+  "$id": "1",
+  "AccountNumber": 19887411,
+  "CustomerId": "0010610623",
+  "Balance": 12709,
+  "AccountType": "Savings",
+  "InterestRate": 0.02
+}

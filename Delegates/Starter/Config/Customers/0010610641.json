@@ -1,0 +1,14 @@
+{
+  "$id": "1",
+  "CustomerId": "0010610641",
+  "FirstName": "Viktor",
+  "LastName": "Magnusson",
+  "AccountNumbers": {
+    "$id": "2",
+    "$values": [
+      19887464,
+      19887465,
+      19887466
+    ]
+  }
+}
