@@ -1,8 +1,9 @@
-﻿using Delegates;
+﻿﻿using Delegates;
 
 using System;
 using System.IO;
 using System.Text;
+using System.Linq;
 using System.Text.Json;
 
 class Program
@@ -43,5 +44,15 @@ class Program
         Console.WriteLine($"Number of customers: {countBankCustomers}");
         Console.WriteLine($"Number of accounts: {countBankAccounts}");
         Console.WriteLine($"Number of transactions: {countBankTransactions}");
+
+        // Display a sample report view for the first customer found
+        var firstCustomer = bank.GetAllCustomers().FirstOrDefault() as BankCustomer;
+        if (firstCustomer != null)
+        {
+            CustomerReportGenerator reportGenerator = new CustomerReportGenerator(firstCustomer);
+            // Example: Generate a report for January 2024
+            DateOnly reportDate = new DateOnly(2024, 1, 1);
+            reportGenerator.GenerateMonthlyReport(firstCustomer, 0, reportDate);
+        }
     }
 }
